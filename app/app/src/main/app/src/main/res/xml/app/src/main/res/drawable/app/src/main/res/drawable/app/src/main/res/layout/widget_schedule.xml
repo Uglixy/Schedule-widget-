@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="horizontal" android:background="@drawable/widget_bg" android:padding="14dp">
+    <LinearLayout android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="vertical">
+        <TextView android:id="@+id/status" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="УРОКИ ЗАКОНЧИЛИСЬ" android:textColor="#4D8DFF" android:textSize="10sp" android:textStyle="bold" android:maxLines="1"/>
+        <TextView android:id="@+id/current" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="Уроков нет" android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold" android:maxLines="1" android:ellipsize="end"/>
+        <TextView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:text=""/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical">
+            <ImageView android:id="@+id/ring" android:layout_width="44dp" android:layout_height="44dp" android:contentDescription="progress"/>
+            <TextView android:id="@+id/next" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:text="Завтра отдыхаем" android:textColor="#BDBDBD" android:textSize="12sp" android:maxLines="2" android:layout_marginStart="10dp"/>
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:layout_width="120dp" android:layout_height="match_parent" android:layout_marginStart="12dp" android:orientation="vertical">
+        <TextView android:id="@+id/day" android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:text="ПН" android:textColor="#9E9E9E" android:textSize="12sp" android:textStyle="bold" android:gravity="end"/>
+        <TextView android:id="@+id/lessons" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+            android:text="1. Алгебра" android:textColor="#E0E0E0" android:textSize="11sp" android:maxLines="6" android:ellipsize="end" android:layout_marginTop="4dp"/>
+        <TextView android:id="@+id/btn" android:layout_width="34dp" android:layout_height="34dp" android:layout_gravity="end"
+            android:background="@drawable/btn_circle" android:gravity="center" android:text="›" android:textColor="#000000" android:textSize="18sp" android:textStyle="bold"/>
+    </LinearLayout>
+</LinearLayout>
